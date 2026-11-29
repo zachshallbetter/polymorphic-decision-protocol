@@ -6,6 +6,7 @@ authors:
   - family-names: Shallbetter
     given-names: Zachary
     orcid: "https://orcid.org/0009-0009-9450-3429"
+    affiliation: "Independent Researcher"
 version: "1.4.1"
 license: MIT
 repository-code: "https://github.com/zachshallbetter/polymorphic-decision-protocol"

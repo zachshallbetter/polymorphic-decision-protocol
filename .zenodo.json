@@ -6,7 +6,8 @@
   "creators": [
     {
       "name": "Shallbetter, Zachary",
-      "orcid": "0009-0009-9450-3429"
+      "orcid": "0009-0009-9450-3429",
+      "affiliation": "Independent Researcher"
     }
   ],
   "keywords": [
@@ -31,6 +32,16 @@
     {
       "identifier": "10.5281/zenodo.23798205",
       "relation": "isNewVersionOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/download/v1.4.1/PDP-paper-v1.0.0.pdf",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/zachshallbetter/polymorphic-decision-protocol/releases/tag/v1.4.1",
+      "relation": "isIdenticalTo",
       "resource_type": "software"
     }
   ]
