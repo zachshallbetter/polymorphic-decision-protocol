@@ -154,14 +154,14 @@ Read [`.agents/AGENTS.md`](.agents/AGENTS.md) before writing code, modifying dat
 
 # Polymorphic Decision Protocol (PDP)
 
+A procedure for making high-uncertainty decisions with panels of AI systems, where consensus is discounted by input provenance, model confidence is tested under controlled pressure, and the human owns the weights, the stakes, and the exit.
+
 - **Identifier:** `pdp`
 - **Protocol version:** `1.3.1`
 - **Repository release:** `1.4.1` (curated GitHub release with separate software and paper archives; no Zenodo deposit)
 - **Software package version:** `0.2.0` (Rust and npm packages; versioned independently from the protocol)
 - **Status:** Normative Candidate; local workflow implemented; no empirical validation
 - **Question:** How should a high-uncertainty decision be made with a panel of systems while preserving human ownership of weights, stakes, and exit?
-
-A procedure for making high-uncertainty decisions with panels of AI systems, where consensus is discounted by input provenance, model confidence is tested under controlled pressure, and the human owns the weights, the stakes, and the exit.
 
 Stable GitHub releases build and attach the software ZIP from that version's curated manifest. Release v1.4.1 also carries the separately licensed paper v1.0.0 and its research records, plus a standalone PDF. The paper is a public pre-review preprint, not peer reviewed; author verification and some declarations remain incomplete, and no paper DOI or Zenodo deposit is claimed. The workflow does not deposit to Zenodo; archival deposits remain a separate RPP-controlled human action.
 
@@ -188,6 +188,8 @@ The protocol assigns evidence and argument to systems and reserves weights, stak
 Read the normative specification in the repository source, then the architecture and schema as proposals. Read Test 002 as an unexecuted research plan. The curated software package does not include case narratives or research papers.
 
 ## How to verify
+
+Prerequisites: a Rust toolchain (`cargo`) and Node.js with `--experimental-strip-types` support (Node 22.6 or later), with `npm install` run once for the TypeScript tooling. The local app itself runs on macOS only (see `docs/local-toolkit.md`).
 
 The checks below cover the implemented code only. They are unit and syntax checks, not empirical evaluation of the protocol.
 

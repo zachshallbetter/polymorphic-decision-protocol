@@ -2,7 +2,7 @@
 
 This repository holds the protocol specification, its reference architecture and schema, a Rust and browser local toolkit, and a research plan. Read the [README](README.md) first: it separates what is documented from what is implemented and what is validated, and contributions are held to the same distinction.
 
-Protocol doctrine, editorial rules and quality gates are in [`AGENTS.md`](AGENTS.md) and [`.agents/AGENTS.md`](.agents/AGENTS.md). Read them before editing a specification, the database schema, or the code. They apply to people and agents alike.
+Protocol doctrine, editorial rules and quality gates are in [`AGENTS.md`](AGENTS.md) and [`.agents/AGENTS.md`](.agents/AGENTS.md). Read them before editing a specification, the database schema, or the code. They apply to every contributor.
 
 ## Setup
 
