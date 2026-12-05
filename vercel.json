@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "buildCommand": "mkdir -p dist && npx esbuild ui/pdp-core.ts --bundle --format=esm --outfile=dist/pdp-core.js && cp ui/index.html dist/index.html",
   "outputDirectory": "dist",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)llms*.txt'",
   "git": {
     "deploymentEnabled": {
       "**": false,
